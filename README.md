@@ -1,19 +1,14 @@
 # Laboratorio-Informatica
 
-Programa en C++ que controla las computadoras del laboratorio de informática del Centro Educativo Los Sabios usando clases y objetos.
+Este proyecto es para la clase de programación. Es un programa en C++ para controlar las computadoras del laboratorio del Centro Educativo Los Sabios.
 
-## ¿Qué hace el programa?
-- Registra computadoras con código, marca y memoria RAM
-- Asigna computadoras a estudiantes si están disponibles
-- Libera computadoras cuando el estudiante termina
-- Muestra la lista de todas las computadoras con su estado (Disponible / Ocupado)
-- Valida que no se asigne un equipo que ya está ocupado
+Lo hice usando clases y objetos, que era lo que pedía el profe.
 
-## Archivos
-- main.cpp - Código fuente del programa
-- Capturas de pantalla - Evidencia de que el programa funciona
+El programa hace lo siguiente:
+Registra las computadoras con su código, marca y memoria RAM. Después se puede asignar una computadora a un estudiante, pero solo si está disponible. Si ya está ocupada no deja asignarla. También se puede liberar cuando ya no se está usando y se puede ver la lista de todas las computadoras con su estado.
 
-## Cómo ejecutarlo
-1. Abrir el archivo main.cpp en Visual Studio
-2. Compilar y ejecutar
-3. Usar el menú para registrar, asignar, liberar y mostrar equipos
+Archivos que tiene este repositorio:
+main.cpp que es el código del programa.
+Las capturas de pantalla de cuando lo probé y funcionó.
+
+Para probarlo hay que abrir el main.cpp en Visual Studio, compilarlo y usar el menú que sale. Ahí se puede registrar, asignar, liberar y ver las computadoras.
